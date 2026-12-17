@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Style guide web Indomie x Butter Baby</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Paytone+One&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="gaya.css">
+<style>
+main>section{margin-bottom:110px}
+.buka{margin:var(--tepi) var(--tepi) 90px;padding:clamp(36px,6vw,84px)}
+.buka h1{font-size:clamp(2.6rem,6.6vw,5.6rem);max-width:13ch}
+.buka p{font-size:1.2rem;max-width:48ch;margin:22px 0 30px;font-weight:500}
+.ket{max-width:60ch;margin:14px 0 36px}
+.palet{display:grid;grid-template-columns:3fr 3fr 1.6fr 1.4fr 1.6fr;gap:14px}
+.palet div{min-height:300px;padding:24px;border-radius:var(--r-sedang);display:flex;flex-direction:column;justify-content:flex-end}
+.palet b{font:400 1.5rem/1.2 var(--judul)}
+.palet p{margin-top:8px;font-size:.98rem;line-height:1.45}
+.huruf{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center}
+.huruf .b{font-family:var(--judul);font-size:clamp(4rem,11.5vw,9.4rem);line-height:.95;color:var(--merah)}
+.huruf p+p{margin-top:18px}
+.ciri{display:grid;grid-template-columns:repeat(12,1fr);gap:20px 20px}
+.ciri figure:nth-child(1){grid-column:span 7}.ciri figure:nth-child(2){grid-column:span 5}
+.ciri figure:nth-child(3){grid-column:span 5;margin-top:40px}.ciri figure:nth-child(4){grid-column:span 7;margin-top:40px}
+.ciri .panel{height:300px}
+.ciri figcaption{margin-top:14px;max-width:50ch}
+.ciri figcaption b{display:block;font:400 1.3rem/1.3 var(--judul)}
+.keluar{display:flex;justify-content:center;align-items:flex-end}.keluar img{width:300px;margin-bottom:40px;margin-top:-40px}
+.lapis{position:relative}.lapis>img{width:72%;height:300px;object-fit:cover;border-radius:var(--r-besar)}
+.lapis .kecap{position:absolute;right:0;bottom:-24px;height:auto;width:46%;padding:28px}
+.lapis+figcaption{margin-top:38px}
+.tbs{display:flex;flex-wrap:wrap;gap:28px;padding:40px}
+.tbs span{display:block}.tbs small{display:block;font-size:.95rem;margin-top:10px}
+.sorot{background:#fff}.tekan{background:var(--kecap);color:#fff}.fokus{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:760px){main>section{margin-bottom:76px}.palet,.huruf{grid-template-columns:1fr}.palet div{min-height:130px}.huruf{gap:30px}
+.ciri figure:nth-child(n){grid-column:1/-1;margin-top:12px}.ciri .panel{height:230px}.keluar img{width:230px}.ciri .lapis .kecap{height:auto;width:62%;padding:20px}.lapis>img{width:88%;height:260px}}
+</style>
+</head>
+<body>
+<main>
+<header class="buka panel merah">
+  <h1>Berani seperti rak camilan, rapi seperti portofolio</h1>
+  <p>Style guide versi 2 untuk web tugas Penulisan Hubungan Masyarakat. Warnanya dari Indomie dan Butter Baby, ritmenya belajar dari dua referensi Anda.</p>
+  <a class="tombol" href="index.html">Buka Beranda</a>
+</header>
+
+<section class="wadah">
+  <h2>Warna</h2>
+  <p class="ket">Merah dan kuning memimpin. Toska dan kecap muncul sebagai kejutan, putih memberi jeda.</p>
+  <div class="palet">
+    <div class="merah"><b>Merah Indomie</b><span>#D3202A</span><p>Sampul, kaki halaman, judul berjalan, dan harga.</p></div>
+    <div class="kuning"><b>Kuning mentega</b><span>#FFCB1F</span><p>Panel besar dan tombol. Dipakai kedua brand.</p></div>
+    <div class="toska"><b>Toska</b><span>#1DB9C6</span><p>Dari kotak Butter Baby.</p></div>
+    <div class="kecap"><b>Kecap</b><span>#35140F</span><p>Teks dan panel bertumpuk.</p></div>
+    <div style="border:3px solid var(--kecap)"><b>Putih</b><span>#FFFFFF</span><p>Latar bacaan panjang.</p></div>
+  </div>
+</section>
+
+<section class="wadah huruf">
+  <div class="b">Satu gigitan</div>
+  <div>
+    <h2>Huruf</h2>
+    <p style="margin-top:16px"><b>Paytone One</b> untuk judul. Tebal dan bulat seperti donat, tetapi tetap jelas dibaca saat kecil.</p>
+    <p><b>Figtree</b> untuk isi. Ramah dan ringan, nyaman untuk artikel Feature dan News Release yang panjang.</p>
+  </div>
+</section>
+
+<section class="wadah">
+  <h2>Ciri khas</h2>
+  <p class="ket">Empat hal ini yang membuat webnya dikenali, bahkan tanpa logo.</p>
+  <div class="ciri">
+    <figure><div class="panel merah"></div><figcaption><b>Garis mi</b>Dari kertas pembungkus Butter Baby. Hanya di bidang merah, dengan beda warna tipis.</figcaption></figure>
+    <figure><div class="panel kuning gigit"></div><figcaption><b>Sudut tergigit</b>Seperti donat yang baru dicicipi. Cukup satu di setiap halaman.</figcaption></figure>
+    <figure><div class="panel toska keluar"><img src="aset/donat-rendang.webp" width="655" height="588" alt="Donat ButterMie menonjol keluar dari panel toska"></div><figcaption><b>Donat keluar bingkai</b>Untuk sampul, kartu menu, dan kaki halaman.</figcaption></figure>
+    <figure><div class="lapis"><img src="aset/feature1.jpg" width="480" height="640" alt="Suasana food truck Butter Baby" style="object-position:50% 42%"><div class="panel kecap"><h3>Blok M dan Central Park</h3></div></div><figcaption><b>Panel bertumpuk</b>Informasi penting menindih foto, jadi keduanya dibaca bersama.</figcaption></figure>
+  </div>
+</section>
+
+<section class="wadah">
+  <h2>Tombol</h2>
+  <p class="ket">Contoh tampilan untuk setiap keadaan.</p>
+  <div class="panel merah tbs" inert>
+    <div><span class="tombol">Baca News Release</span><small>Biasa</small></div>
+    <div><span class="tombol sorot">Baca News Release</span><small>Saat disorot</small></div>
+    <div><span class="tombol tekan">Baca News Release</span><small>Saat ditekan</small></div>
+    <div><span class="tombol fokus">Baca News Release</span><small>Lewat keyboard</small></div>
+  </div>
+</section>
+</main>
+</body>
+</html>
