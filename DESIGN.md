@@ -5,7 +5,7 @@ Dial: ENERGY 3 / RHYTHM 3 / MOTION 2
 Referensi rasa (bukan untuk ditiru): Hippeas (panel bulat besar, kartu berwarna) dan Lay's (merah bergelombang, produk keluar bingkai, panel bertumpuk).
 
 ## Warna
-- Merah #D3202A: sampul, kaki, judul berjalan, harga. Dari Indomie.
+- Merah #D3202A: sampul, kaki, judul besar, menu aktif, harga. Dari Indomie.
 - Kuning #FFCB1F: panel besar dan tombol. Titik temu kedua brand.
 - Toska #1DB9C6: panel pendukung, satu per layar. Dari kotak Butter Baby. Teks di atasnya selalu kecap.
 - Kecap #35140F: teks dan panel bertumpuk. Putih: jeda dan bacaan panjang.
@@ -23,7 +23,7 @@ Referensi rasa (bukan untuk ditiru): Hippeas (panel bulat besar, kartu berwarna)
 ## Bentuk dan gerak
 - Radius: panel 40px, kartu 24px, kecil 12px. Tombol bulat penuh supaya beda dari panel.
 - Tanpa bayangan, gradasi, emoji, dan ikon hiasan.
-- Gerak hanya mengikuti gulungan pembaca: judul berjalan dan donat berputar sedikit. Mati kalau pembaca mematikan animasi.
+- Gerak hanya mengikuti gulungan pembaca: donat berputar sedikit. Mati kalau pembaca mematikan animasi.
 
 ## Susunan halaman
 - Beranda berisi ringkasan tiap menu berurutan, masing-masing dengan tombol ke halaman detailnya.
